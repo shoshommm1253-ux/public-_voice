@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "name": "shahd seif",
+        "email": "shosho@gmail.com",
+        "password": "scrypt:32768:8:1$4KEZcsBloCGMJH5L$f2d9b5bc856f93b228b01771d1ec9f4424f983b80e13c0ddcd1238205214fab60bc422a3af93aa87e73b942dd15b1518d13212b756c80a54517cd2c3fe2a8443"
+    },
+    {
+        "id": 2,
+        "name": "ayahassan",
+        "email": "ayahassan@gmail.com",
+        "password": "scrypt:32768:8:1$cvbrMNeJQGn3paTm$6354ac39cf59917cbcc59c8da66f035ae623f6a2ed29c527e942e680fa0f4cbac47e655c1888ee7b9e5fa278605fe7d7fef44fb7069ee90098990822faa1c682"
+    }
+]

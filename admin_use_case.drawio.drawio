@@ -1,0 +1,64 @@
+<mxfile host="Electron" agent="Gemini" scale="1" border="0">
+  <diagram id="admin-use-case-diagram" name="Admin Use Case Diagram">
+    <mxGraphModel dx="1117" dy="687" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="750" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys_boundary" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=34;fillColor=#f8fafc;strokeColor=#0f766e;strokeWidth=2;fontStyle=1;fontSize=13;align=center;" value="Public Voice — Admin Module" vertex="1">
+          <mxGeometry height="650" width="520" x="230" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_login" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0f766e;strokeWidth=1.5;fontStyle=1;" value="Admin Login" vertex="1">
+          <mxGeometry height="52" width="180" x="60" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_view_all" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0f766e;strokeWidth=1.5;fontStyle=1;" value="View All Complaints&#xa;&amp; Statistics" vertex="1">
+          <mxGeometry height="58" width="190" x="60" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_filter" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#475569;strokeWidth=1.5;fontSize=12;" value="Filter &amp; Search&#xa;Complaints" vertex="1">
+          <mxGeometry height="58" width="175" x="315" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_review" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0f766e;strokeWidth=1.5;fontStyle=1;" value="Review Complaint&#xa;Details" vertex="1">
+          <mxGeometry height="58" width="190" x="60" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_attachment" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#475569;strokeWidth=1.5;fontSize=12;" value="View / Download&#xa;Attachment" vertex="1">
+          <mxGeometry height="58" width="175" x="315" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_reply" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0f766e;strokeWidth=1.5;fontStyle=1;" value="Send Reply /&#xa;Response Note" vertex="1">
+          <mxGeometry height="58" width="190" x="60" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_status" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0f766e;strokeWidth=1.5;fontStyle=1;" value="Update Complaint&#xa;Status" vertex="1">
+          <mxGeometry height="58" width="190" x="60" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_logout" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0f766e;strokeWidth=1.5;fontStyle=1;" value="Admin Logout" vertex="1">
+          <mxGeometry height="52" width="180" x="60" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_filter" edge="1" parent="sys_boundary" source="uc_filter" style="endArrow=open;html=1;dashed=1;dashPattern=4 4;strokeColor=#475569;fontSize=11;labelBackgroundColor=#f8fafc;" target="uc_view_all" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_attach" edge="1" parent="sys_boundary" source="uc_attachment" style="endArrow=open;html=1;dashed=1;dashPattern=4 4;strokeColor=#475569;fontSize=11;labelBackgroundColor=#f8fafc;" target="uc_review" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ecfdf5;strokeColor=#0f766e;strokeWidth=2;fontStyle=1;" value="Admin" vertex="1">
+          <mxGeometry height="100" width="50" x="75" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_login" edge="1" parent="1" source="actor_admin" style="endArrow=none;html=1;strokeColor=#0f766e;strokeWidth=1.5;" target="uc_login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_view_all" edge="1" parent="1" source="actor_admin" style="endArrow=none;html=1;strokeColor=#0f766e;strokeWidth=1.5;" target="uc_view_all">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_review" edge="1" parent="1" source="actor_admin" style="endArrow=none;html=1;strokeColor=#0f766e;strokeWidth=1.5;" target="uc_review">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_reply" edge="1" parent="1" source="actor_admin" style="endArrow=none;html=1;strokeColor=#0f766e;strokeWidth=1.5;" target="uc_reply">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_status" edge="1" parent="1" source="actor_admin" style="endArrow=none;html=1;strokeColor=#0f766e;strokeWidth=1.5;" target="uc_status">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_logout" edge="1" parent="1" source="actor_admin" style="endArrow=none;html=1;strokeColor=#0f766e;strokeWidth=1.5;" target="uc_logout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

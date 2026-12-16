@@ -1,0 +1,8 @@
+[
+    {
+        "id": 1,
+        "name": "Sarah Admin",
+        "email": "admin@publicvoice.org",
+        "password": "scrypt:32768:8:1$8SFtETwZd4hmu2pJ$e9e9a35daab9cba5aba82120314759884b81b32be57a1095a46beb5b229f32cc37e79af0a7f0641e449dc80c85ebe9bbbb8d05a931a39696119a6f0144d8413b"
+    }
+]
